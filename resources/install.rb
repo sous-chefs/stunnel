@@ -7,8 +7,8 @@ default_action :create
 
 property :install_method, String, default: 'package', equal_to: %w(package source)
 property :packages, Array, default: lazy { platform_family?('debian') ? %w(stunnel4) : %w(stunnel) }
-property :source_url, String, default: 'https://www.stunnel.org/archive/5.x/stunnel-5.72.tar.gz'
-property :source_checksum, String, default: '3d532941281ae353319735144e4adb9ae489a10b7e309c58a48157f08f42e949'
+property :source_url, String, default: 'https://www.stunnel.org/archive/5.x/stunnel-5.82.tar.gz'
+property :source_checksum, String, default: '8e7438ccd6b3a2ab05182d0846e112a56a7f557ecdee40de07bf67820008bef7'
 property :ssl_devel_package, String, default: lazy { platform_family?('debian') ? 'libssl-dev' : 'openssl-devel' }
 
 action_class do
