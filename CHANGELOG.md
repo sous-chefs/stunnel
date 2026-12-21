@@ -1,5 +1,12 @@
 # Change Log
 
+## [6.0.2](https://github.com/sous-chefs/stunnel/compare/v6.0.1...v6.0.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* build stunnel against current OpenSSL with 5.82 ([291930c](https://github.com/sous-chefs/stunnel/commit/291930c91923bc80c911f36a48f1eb0e2e08676f))
+
 ## [6.0.1](https://github.com/sous-chefs/stunnel/compare/v6.0.0...v6.0.1) (2026-07-09)
 
 
